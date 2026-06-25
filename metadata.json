@@ -1,0 +1,6 @@
+{
+  "name": "MathQuest",
+  "description": "A gamified mathematics adventure quest for elementary students featuring custom story weaving, interactive maps, gold multipliers, and live adaptive AI companion mentors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
